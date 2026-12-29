@@ -19,6 +19,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Changa,system-
 button,input,select{font:inherit;color:inherit}
 button{cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+[hidden]{display:none!important}
 svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .loading{padding:40px 16px;text-align:center;color:var(--mute)}
 
@@ -93,7 +94,7 @@ input[type=text],input[type=search],input[type=number],select{width:100%;min-hei
 
 /* المصحف: شكل صفحة مصحف المدينة المطبوع */
 .mushaf{background:var(--page);border-radius:10px;padding:10px 12px 8px;max-width:680px;margin:0 auto;box-shadow:0 1px 0 var(--line),0 8px 24px rgba(0,0,0,.06)}
-.pghead{display:flex;justify-content:space-between;font-family:Hafs,serif;font-size:15px;color:var(--q);padding:0 6px 4px}
+.pghead{display:flex;justify-content:space-between;font-family:Changa,sans-serif;font-size:15px;color:var(--q);padding:0 6px 4px}
 .frame{border:2px solid var(--acc);border-radius:4px;padding:3px;}
 .frame>.qtext{border:1px solid color-mix(in srgb,var(--main2) 70%,transparent);border-radius:2px;padding:.35em .55em}
 .opening .frame>.qtext{min-height:28em;display:flex;flex-direction:column;justify-content:center;padding:1.5em 2.4em}
@@ -111,7 +112,7 @@ input[type=text],input[type=search],input[type=number],select{width:100%;min-hei
 .ln.qpc .an{font-family:inherit}
 .hl{background:color-mix(in srgb,var(--acc) 28%,transparent)}
 .pgnum{text-align:center;margin-top:6px}
-.pgnum span{display:inline-block;min-width:2.6em;padding:0 .6em;font-family:Hafs,serif;font-size:15px;color:var(--q);border:1px solid var(--acc);border-radius:999px}
+.pgnum span{display:inline-block;min-width:2.6em;padding:0 .6em;font-family:Changa,sans-serif;font-size:15px;color:var(--q);border:1px solid var(--acc);border-radius:999px}
 .pager{display:flex;gap:8px;align-items:center;justify-content:center;margin:12px 0}
 .pager select{width:auto}
 .ayahs .ay{padding:12px 0;border-bottom:1px solid var(--line)}
